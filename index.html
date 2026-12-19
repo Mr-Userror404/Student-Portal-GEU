@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Student Portal Logo">
+        <div class="brand-text">
+          <h1>Student Portal</h1>
+          <p>B.Tech CSE (1st Year) &bull; GEU Dehradun</p>
+        </div>
+      </a>
+
+      <button class="menu-btn" onclick="toggleMenu()">&#9776; Menu</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="objectives.html">Objectives</a></li>
+        <li><a href="notices.html">Notices</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge badge-current" id="todayLabel">Welcome, B.Tech CSE 1st Year</span>
+        <h2>Academic Information &amp; Timetable Portal</h2>
+        <p>
+          Access your weekly class timetable, classroom venues, subject details, faculty contacts,
+          course outcomes, and latest university notices — all in one clean place.
+        </p>
+        <a href="timetable.html" class="btn">View Weekly Timetable</a>
+        <a href="courses.html" class="btn btn-outline">Explore Courses</a>
+      </div>
+      <div>
+        <img src="images/campus.jpg" alt="Graphic Era University Campus">
+      </div>
+    </div>
+  </section>
+
+  <!-- Current & Upcoming Activities (Requirement 14) -->
+  <section class="content-section">
+    <div class="container">
+      <h2 class="section-title">Current &amp; Upcoming Activities</h2>
+      <div class="card-grid">
+        <div class="card">
+          <span class="badge badge-current">CURRENTLY ACTIVE</span>
+          <h3>Web Development Project Evaluation</h3>
+          <p><strong>Date:</strong> Dec 18 &ndash; Dec 22, 2026</p>
+          <p><strong>Venue:</strong> CS Lab 2, Academic Block B</p>
+          <p>First-semester HTML, CSS, and JavaScript project demonstrations are currently underway.</p>
+        </div>
+
+        <div class="card">
+          <span class="badge badge-upcoming">UPCOMING</span>
+          <h3>End-Semester Theory Examinations</h3>
+          <p><strong>Date:</strong> Starts Jan 05, 2027</p>
+          <p><strong>Venue:</strong> Main Examination Hall</p>
+          <p>Download admit cards from the student ERP and verify your seating plan on the Notices page.</p>
+        </div>
+
+        <div class="card">
+          <span class="badge badge-upcoming">UPCOMING</span>
+          <h3>C Programming Practical Viva</h3>
+          <p><strong>Date:</strong> Dec 28, 2026</p>
+          <p><strong>Venue:</strong> Programming Lab 1</p>
+          <p>Bring your printed C Programming term-work file signed by the lab instructor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Portal Guide -->
+  <section class="content-section">
+    <div class="container">
+      <h2 class="section-title">What You Can Find Here</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Weekly Timetable</h3>
+          <p>Check theory and practical time slots, classroom venues, and submit timetable queries.</p>
+          <a href="timetable.html" class="back-home">Go to Timetable &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Courses &amp; Faculty</h3>
+          <p>Search all 1st-semester subjects by name or code, view details, and find faculty emails.</p>
+          <a href="courses.html" class="back-home">Go to Courses &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Objectives &amp; Outcomes</h3>
+          <p>Understand what each course teaches and the skills you will gain by the end of the semester.</p>
+          <a href="objectives.html" class="back-home">Go to Objectives &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Notices &amp; Calendar</h3>
+          <p>Stay updated with exam dates, assignment deadlines, and official department notices.</p>
+          <a href="notices.html" class="back-home">Go to Notices &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>Academic Year 2026&ndash;2027</strong> | Department of Computer Science &amp; Engineering</p>
+      <p>Graphic Era (Deemed to be University), Dehradun &bull; Student Timetable &amp; Course Information Portal</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

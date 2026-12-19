@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | Courses &amp; Faculty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Student Portal Logo">
+        <div class="brand-text">
+          <h1>Student Portal</h1>
+          <p>B.Tech CSE (1st Year) &bull; GEU Dehradun</p>
+        </div>
+      </a>
+
+      <button class="menu-btn" onclick="toggleMenu()">&#9776; Menu</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="courses.html" class="active">Courses</a></li>
+        <li><a href="objectives.html">Objectives</a></li>
+        <li><a href="notices.html">Notices</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h2>Courses &amp; Faculty Directory</h2>
+      <p>Browse all 1st-semester subjects, course details, and instructor information.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <a href="index.html" class="back-home">&larr; Back to Home Page</a>
+  </div>
+
+  <!-- Search & Filter Interaction (Requirement 13) -->
+  <section class="content-section">
+    <div class="container">
+      <h2 class="section-title">Course List &amp; Details</h2>
+
+      <div class="filter-bar">
+        <input type="text" id="courseSearch" onkeyup="filterCourses()" placeholder="Search by course name or code (e.g., C Programming, TCS 101)...">
+        <select id="courseType" onchange="filterCourses()">
+          <option value="all">All Types (Theory &amp; Practical)</option>
+          <option value="Theory + Practical">Theory + Practical</option>
+          <option value="Theory">Theory Only</option>
+        </select>
+      </div>
+
+      <p id="noCoursesMsg" style="display:none; font-weight:bold; color:#D4621A; margin-bottom:15px;">
+        No courses match your search. Try a different keyword.
+      </p>
+
+      <!-- Course List + Separate Detail Area for Each Course (Requirements 3 & 4) -->
+      <div class="card-grid">
+        <div class="card course-card" data-name="Programming for Problem Solving C Programming" data-code="TCS 101" data-type="Theory + Practical">
+          <span class="badge badge-practical">Theory + Practical</span>
+          <h3>TCS 101: C Programming</h3>
+          <p><strong>Credits:</strong> 4 &bull; <strong>Lab:</strong> PCS 101</p>
+          <p>Covers variables, loops, arrays, pointers, functions, structures, and file handling in C.</p>
+          <p><strong>Instructor:</strong> Prof. R. Sharma</p>
+        </div>
+
+        <div class="card course-card" data-name="Introduction to Web Development HTML CSS JavaScript" data-code="TWD 101" data-type="Theory + Practical">
+          <span class="badge badge-practical">Theory + Practical</span>
+          <h3>TWD 101: Web Development</h3>
+          <p><strong>Credits:</strong> 3 &bull; <strong>Lab:</strong> PWD 101</p>
+          <p>Covers HTML5 structure, CSS3 styling, responsive layouts, and JavaScript DOM &amp; form validation.</p>
+          <p><strong>Instructor:</strong> Dr. Chitransh Bose</p>
+        </div>
+
+        <div class="card course-card" data-name="Engineering Mathematics" data-code="TMA 101" data-type="Theory">
+          <span class="badge badge-theory">Theory Only</span>
+          <h3>TMA 101: Engineering Mathematics I</h3>
+          <p><strong>Credits:</strong> 4</p>
+          <p>Covers matrices, linear algebra, differential calculus, multivariable calculus, and vector analysis.</p>
+          <p><strong>Instructor:</strong> Dr. A. Verma</p>
+        </div>
+
+        <div class="card course-card" data-name="Basic Electrical Engineering" data-code="TEE 101" data-type="Theory + Practical">
+          <span class="badge badge-practical">Theory + Practical</span>
+          <h3>TEE 101: Basic Electrical Engg.</h3>
+          <p><strong>Credits:</strong> 4 &bull; <strong>Lab:</strong> PEE 101</p>
+          <p>Covers DC circuits &amp; theorems, single-phase AC &amp; RLC circuits, wiring, switches, and earthing.</p>
+          <p><strong>Instructor:</strong> Prof. S. Negi</p>
+        </div>
+
+        <div class="card course-card" data-name="Engineering Physics" data-code="TPH 101" data-type="Theory + Practical">
+          <span class="badge badge-practical">Theory + Practical</span>
+          <h3>TPH 101: Engineering Physics</h3>
+          <p><strong>Credits:</strong> 4 &bull; <strong>Lab:</strong> PPH 101</p>
+          <p>Covers wave optics, lasers, fiber optics, quantum mechanics basics, and semiconductor physics.</p>
+          <p><strong>Instructor:</strong> Dr. M. Joshi</p>
+        </div>
+
+        <div class="card course-card" data-name="Design Thinking" data-code="TDT 101" data-type="Theory">
+          <span class="badge badge-theory">Theory Only</span>
+          <h3>TDT 101: Design Thinking</h3>
+          <p><strong>Credits:</strong> 2</p>
+          <p>Focuses on empathy, problem definition, ideation, rapid prototyping, and user testing for real-world products.</p>
+          <p><strong>Instructor:</strong>Dr. Neeraj Singhar </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Faculty / Instructor Information Section (Requirement 5) -->
+  <section class="content-section">
+    <div class="container">
+      <h2 class="section-title">Faculty &amp; Instructor Information</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Faculty Name</th>
+              <th>Subject</th>
+              <th>Department</th>
+              <th>Office Cabin</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Dr. Neeraj Singhar</strong></td>
+              <td>Mechanical Engineering ( ME 101)</td>
+              <td>Mechanical Engineering</td>
+              <td>Block B, Room 210</td>
+              <td>neeraj.singhar@geu.ac.in</td>
+            </tr>
+            <tr>
+              <td><strong>Prof. R. Sharma</strong></td>
+              <td>C Programming (TCS 101)</td>
+              <td>CSE</td>
+              <td>Block B, Room 105</td>
+              <td>r.sharma@geu.ac.in</td>
+            </tr>
+            <tr>
+              <td><strong>Dr. A. Verma</strong></td>
+              <td>Engineering Mathematics (TMA 101)</td>
+              <td>Mathematics</td>
+              <td>Block A, Room 302</td>
+              <td>a.verma@geu.ac.in</td>
+            </tr>
+            <tr>
+              <td><strong>Prof. S. Negi</strong></td>
+              <td>Basic Electrical Engg. (TEE 101)</td>
+              <td>Electrical</td>
+              <td>Block C, Room 114</td>
+              <td>s.negi@geu.ac.in</td>
+            </tr>
+            <tr>
+              <td><strong>Dr. M. Joshi</strong></td>
+              <td>Engineering Physics (TPH 101)</td>
+              <td>Physics</td>
+              <td>Block A, Room 208</td>
+              <td>m.joshi@geu.ac.in</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>Academic Year 2026&ndash;2027</strong> | Department of Computer Science &amp; Engineering</p>
+      <p>Graphic Era (Deemed to be University), Dehradun &bull; Student Timetable &amp; Course Information Portal</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

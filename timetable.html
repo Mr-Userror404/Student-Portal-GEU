@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | Weekly Timetable</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Student Portal Logo">
+        <div class="brand-text">
+          <h1>Student Portal</h1>
+          <p>B.Tech CSE (1st Year) &bull; GEU Dehradun</p>
+        </div>
+      </a>
+
+      <button class="menu-btn" onclick="toggleMenu()">&#9776; Menu</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html" class="active">Timetable</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="objectives.html">Objectives</a></li>
+        <li><a href="notices.html">Notices</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h2>Weekly Class Timetable (Section S)</h2>
+      <p>B.Tech Computer Science &amp; Engineering &bull; Semester 1</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <a href="index.html" class="back-home">&larr; Back to Home Page</a>
+  </div>
+
+  <!-- Schedule Explanation (Requirement 16) -->
+  <section class="content-section">
+    <div class="container">
+      <img src="images/lecture-hall.jpg" alt="University Lecture Hall" class="subpage-img">
+      <h2 class="section-title">How the Weekly Schedule Works</h2>
+      <p style="margin-bottom: 15px;">
+        Classes run from <strong>Monday to Friday, 9:00 AM to 4:00 PM</strong>, with a 1-hour lunch break from
+        <strong>12:00 PM to 1:00 PM</strong>. Each theory lecture is 1 hour long, while practical lab sessions are
+        2 hours long for hands-on coding and hardware practice. Today's row is highlighted automatically.
+      </p>
+
+      <!-- Theory vs Practical Section (Requirement 17) -->
+      <div class="card-grid" style="margin-bottom: 25px;">
+        <div class="card">
+          <span class="badge badge-theory">THEORY SESSIONS</span>
+          <h3>Classroom Lectures</h3>
+          <p>Held in Lecture Theaters (LT-4, B-204). Focus on core concepts, problem-solving, and exam preparation.</p>
+        </div>
+        <div class="card">
+          <span class="badge badge-practical">PRACTICAL SESSIONS</span>
+          <h3>Laboratory &amp; Workshops</h3>
+          <p>Held in Computer &amp; Electrical Labs (CS Lab 2, Prog Lab 1, BEE Lab). Focus on coding, circuits, and projects.</p>
+        </div>
+      </div>
+
+      <!-- Weekly Timetable Table (Requirements 2, 9, 15, 18) -->
+      <h2 class="section-title">Weekly Schedule &amp; Venues</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>09:00 &ndash; 10:00</th>
+              <th>10:00 &ndash; 11:00</th>
+              <th>11:00 &ndash; 12:00</th>
+              <th>12:00 &ndash; 01:00</th>
+              <th>01:00 &ndash; 02:00</th>
+              <th>02:00 &ndash; 04:00</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="day-Monday">
+              <td><strong>Monday</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                C Programming (TCS 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Engg. Maths (TMA 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Basic Electrical (TEE 101)
+                <span class="venue">Venue: B-204</span>
+              </td>
+              <td><strong>LUNCH BREAK</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Web Dev (TWD 101)
+                <span class="venue">Venue: B-204</span>
+              </td>
+              <td>
+                <span class="badge badge-practical">Practical</span><br>
+                C Programming Lab (PCS 101)
+                <span class="venue">Venue: Prog Lab 1</span>
+              </td>
+            </tr>
+            <tr id="day-Tuesday">
+              <td><strong>Tuesday</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Engg. Physics (TPH 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                C Programming (TCS 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Design Thinking (TDT 101)
+                <span class="venue">Venue: B-102</span>
+              </td>
+              <td><strong>LUNCH BREAK</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Engg. Maths (TMA 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td>
+                <span class="badge badge-practical">Practical</span><br>
+                Web Dev Lab (PWD 101)
+                <span class="venue">Venue: CS Lab 2</span>
+              </td>
+            </tr>
+            <tr id="day-Wednesday">
+              <td><strong>Wednesday</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Basic Electrical (TEE 101)
+                <span class="venue">Venue: B-204</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Engg. Physics (TPH 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                C Programming (TCS 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td><strong>LUNCH BREAK</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Web Dev (TWD 101)
+                <span class="venue">Venue: B-204</span>
+              </td>
+              <td>
+                <span class="badge badge-practical">Practical</span><br>
+                Basic Electrical Lab (PEE 101)
+                <span class="venue">Venue: BEE Lab</span>
+              </td>
+            </tr>
+            <tr id="day-Thursday">
+              <td><strong>Thursday</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Engg. Maths (TMA 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Design Thinking (TDT 101)
+                <span class="venue">Venue: B-102</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Engg. Physics (TPH 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td><strong>LUNCH BREAK</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Basic Electrical (TEE 101)
+                <span class="venue">Venue: B-204</span>
+              </td>
+              <td>
+                <span class="badge badge-practical">Practical</span><br>
+                Physics Lab (PPH 101)
+                <span class="venue">Venue: Physics Lab 1</span>
+              </td>
+            </tr>
+            <tr id="day-Friday">
+              <td><strong>Friday</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Web Dev (TWD 101)
+                <span class="venue">Venue: B-204</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                C Programming (TCS 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Engg. Maths (TMA 101)
+                <span class="venue">Venue: LT-4</span>
+              </td>
+              <td><strong>LUNCH BREAK</strong></td>
+              <td>
+                <span class="badge badge-theory">Theory</span><br>
+                Design Thinking (TDT 101)
+                <span class="venue">Venue: B-102</span>
+              </td>
+              <td>
+                <span class="badge badge-practical">Practical</span><br>
+                Web Dev Project Lab (PWD 101)
+                <span class="venue">Venue: CS Lab 2</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timetable Query Form (Requirements 10 & 11) -->
+  <section class="content-section">
+    <div class="container">
+      <h2 class="section-title">Submit a Timetable Query</h2>
+      <div class="form-box">
+        <form id="timetableForm" onsubmit="validateQueryForm(event)" novalidate>
+          <div class="form-group">
+            <label for="studentName">Student Full Name *</label>
+            <input type="text" id="studentName" placeholder="e.g., Mukseh Yadav">
+            <span class="error-msg" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="rollNo">University Roll Number *</label>
+            <input type="text" id="rollNo" placeholder="e.g., 2604123">
+            <span class="error-msg" id="rollError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="studentEmail">University Email *</label>
+            <input type="email" id="studentEmail" placeholder="e.g., student@geu.ac.in">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="queryDay">Related Day *</label>
+            <select id="queryDay">
+              <option value="">-- Select Day --</option>
+              <option value="Monday">Monday</option>
+              <option value="Tuesday">Tuesday</option>
+              <option value="Wednesday">Wednesday</option>
+              <option value="Thursday">Thursday</option>
+              <option value="Friday">Friday</option>
+            </select>
+            <span class="error-msg" id="dayError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="queryMsg">Your Query *</label>
+            <textarea id="queryMsg" rows="4" placeholder="Describe any room clash, timing issue, or lab group question..."></textarea>
+            <span class="error-msg" id="msgError"></span>
+          </div>
+
+          <button type="submit" class="btn">Send Query</button>
+          <div class="success-msg" id="formSuccess">
+            Thank you! Your timetable query has been submitted to the CSE Department coordinator.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>Academic Year 2026&ndash;2027</strong> | Department of Computer Science &amp; Engineering</p>
+      <p>Graphic Era (Deemed to be University), Dehradun &bull; Student Timetable &amp; Course Information Portal</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

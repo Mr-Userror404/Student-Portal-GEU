@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | Academic Notices &amp; Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Student Portal Logo">
+        <div class="brand-text">
+          <h1>Student Portal</h1>
+          <p>B.Tech CSE (1st Year) &bull; GEU Dehradun</p>
+        </div>
+      </a>
+
+      <button class="menu-btn" onclick="toggleMenu()">&#9776; Menu</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="objectives.html">Objectives</a></li>
+        <li><a href="notices.html" class="active">Notices</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h2>Academic Notices &amp; Important Dates</h2>
+      <p>Official department announcements, test schedules, and assignment deadlines.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <a href="index.html" class="back-home">&larr; Back to Home Page</a>
+  </div>
+
+  <!-- Requirement 8: Notice page for academic announcements -->
+  <section class="content-section">
+    <div class="container">
+      <h2 class="section-title">Latest Academic Announcements</h2>
+      <div class="card-grid">
+        <div class="card">
+          <span class="badge badge-current">NEW NOTICE</span>
+          <h3>Web Development Project Submission</h3>
+          <p><strong>Posted:</strong> Dec 18, 2026</p>
+          <p>All Section S students must present their Project 3 website in CS Lab 2 with clean, self-editable HTML, CSS, and JS files.</p>
+        </div>
+
+        <div class="card">
+          <span class="badge badge-upcoming">EXAMINATION</span>
+          <h3>End-Semester Admit Cards Available</h3>
+          <p><strong>Posted:</strong> Dec 16, 2026</p>
+          <p>Students with at least 75% attendance can download their admit cards from the university ERP starting Dec 26, 2026.</p>
+        </div>
+
+        <div class="card">
+          <span class="badge badge-theory">PRACTICAL</span>
+          <h3>C Programming Term-Work Format</h3>
+          <p><strong>Posted:</strong> Dec 12, 2026</p>
+          <p>Submit printed C term-work files in Times New Roman (14pt) with bold problem statements and outputs on separate pages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Requirement 7: Calendar area for tests, assignments and important dates -->
+  <section class="content-section">
+    <div class="container">
+      <h2 class="section-title">Academic Calendar: Tests, Assignments &amp; Deadlines</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Event / Activity</th>
+              <th>Subject</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Dec 19, 2026</strong></td>
+              <td>Web Development Project Evaluation</td>
+              <td>TWD 101</td>
+              <td><span class="badge badge-current">Current</span></td>
+            </tr>
+            <tr>
+              <td><strong>Dec 23, 2026</strong></td>
+              <td>BEE Unit 1&ndash;3 Assignment Submission</td>
+              <td>TEE 101</td>
+              <td><span class="badge badge-upcoming">Upcoming</span></td>
+            </tr>
+            <tr>
+              <td><strong>Dec 28, 2026</strong></td>
+              <td>C Programming Practical &amp; Viva</td>
+              <td>PCS 101</td>
+              <td><span class="badge badge-upcoming">Upcoming</span></td>
+            </tr>
+            <tr>
+              <td><strong>Jan 05, 2027</strong></td>
+              <td>End-Semester Theory Exams Begin</td>
+              <td>All Subjects</td>
+              <td><span class="badge badge-upcoming">Upcoming</span></td>
+            </tr>
+            <tr>
+              <td><strong>Jan 22, 2027</strong></td>
+              <td>Semester 1 Winter Break Starts</td>
+              <td>University Wide</td>
+              <td><span class="badge badge-upcoming">Upcoming</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>Academic Year 2026&ndash;2027</strong> | Department of Computer Science &amp; Engineering</p>
+      <p>Graphic Era (Deemed to be University), Dehradun &bull; Student Timetable &amp; Course Information Portal</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

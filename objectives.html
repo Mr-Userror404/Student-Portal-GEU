@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | Course Objectives &amp; Outcomes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Student Portal Logo">
+        <div class="brand-text">
+          <h1>Student Portal</h1>
+          <p>B.Tech CSE (1st Year) &bull; GEU Dehradun</p>
+        </div>
+      </a>
+
+      <button class="menu-btn" onclick="toggleMenu()">&#9776; Menu</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="objectives.html" class="active">Objectives</a></li>
+        <li><a href="notices.html">Notices</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h2>Course Objectives &amp; Learning Outcomes</h2>
+      <p>What students learn and achieve in B.Tech CSE Semester 1.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <a href="index.html" class="back-home">&larr; Back to Home Page</a>
+  </div>
+
+  <!-- Requirement 6: Page describing course objectives and outcomes -->
+  <section class="content-section">
+    <div class="container">
+      <img src="images/books.jpg" alt="Academic Books" class="subpage-img">
+
+      <h2 class="section-title">Subject-Wise Objectives &amp; Outcomes</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>TCS 101: C Programming</h3>
+          <p><strong>Objective:</strong> Build logical thinking and foundational programming skills using C.</p>
+          <p><strong>Outcome:</strong> Students can write, debug, and optimize programs using arrays, pointers, functions, and file handling.</p>
+        </div>
+
+        <div class="card">
+          <h3>TWD 101: Web Development</h3>
+          <p><strong>Objective:</strong> Teach the fundamentals of building structured, styled, and interactive websites.</p>
+          <p><strong>Outcome:</strong> Students can create multi-page responsive sites using semantic HTML, CSS, and JavaScript validation.</p>
+        </div>
+
+        <div class="card">
+          <h3>TEE 101: Basic Electrical Engg.</h3>
+          <p><strong>Objective:</strong> Introduce DC/AC circuit analysis and safe electrical installation practices.</p>
+          <p><strong>Outcome:</strong> Students can solve network theorems, analyze RLC circuits, and understand wiring and earthing standards.</p>
+        </div>
+
+        <div class="card">
+          <h3>TMA 101: Engineering Mathematics I</h3>
+          <p><strong>Objective:</strong> Provide mathematical tools essential for engineering and computer science.</p>
+          <p><strong>Outcome:</strong> Students can apply matrices, eigenvalues, and calculus to solve engineering problems.</p>
+        </div>
+
+        <div class="card">
+          <h3>TPH 101: Engineering Physics</h3>
+          <p><strong>Objective:</strong> Connect core physics principles with modern electronics and computing.</p>
+          <p><strong>Outcome:</strong> Students understand lasers, optical fibers, and semiconductor behavior used in hardware.</p>
+        </div>
+
+        <div class="card">
+          <h3>TDT 101: Design Thinking</h3>
+          <p><strong>Objective:</strong> Develop user-centered innovation and structured problem-solving habits.</p>
+          <p><strong>Outcome:</strong> Students can identify real user pain points, brainstorm solutions, and build testable prototypes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>Academic Year 2026&ndash;2027</strong> | Department of Computer Science &amp; Engineering</p>
+      <p>Graphic Era (Deemed to be University), Dehradun &bull; Student Timetable &amp; Course Information Portal</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
